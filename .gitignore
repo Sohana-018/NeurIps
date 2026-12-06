@@ -1,0 +1,11 @@
+# Virtual environment and local backups
+.venv/
+.venv.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor settings
+.vscode/

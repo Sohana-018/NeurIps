@@ -1,0 +1,46 @@
+=== extension run 2026-12-01 19:07:38  ===
+grid (same for all four): [0.05, 0.1, 0.25, 0.5, 1.0, 2.0, 4.0] | tuning seeds [0, 1, 2] ... | fresh seeds [1000, 1001, 1002] ...
+reusing finished values from final_run_dec1\results.json (read only)
+ginop:0.05 mean over tuning seeds: 980 (2.3 min elapsed)
+ginop:0.1 mean over tuning seeds: 980 (4.5 min elapsed)
+ginop:0.25 copied from old results
+ginop:0.5 copied from old results
+ginop:1.0 copied from old results
+ginop:2.0 copied from old results
+ginop:4.0 copied from old results
+maxinp:0.05 mean over tuning seeds: 844 (6.7 min elapsed)
+maxinp:0.1 mean over tuning seeds: 844 (8.9 min elapsed)
+maxinp:0.25 copied from old results
+maxinp:0.5 copied from old results
+maxinp:1.0 copied from old results
+maxinp:2.0 copied from old results
+maxinp:4.0 copied from old results
+colstim:0.05 mean over tuning seeds: 533 (10.6 min elapsed)
+colstim:0.1 mean over tuning seeds: 600 (12.3 min elapsed)
+colstim:0.25 copied from old results
+colstim:0.5 copied from old results
+colstim:1.0 copied from old results
+colstim:2.0 copied from old results
+colstim:4.0 copied from old results
+fgts:0.05 copied from old results
+fgts:0.1 copied from old results
+fgts:0.25 copied from old results
+fgts:0.5 copied from old results
+fgts:1.0 copied from old results
+fgts:2.0 copied from old results
+fgts:4.0 copied from old results
+
+Re-pick on seeds 0-9 only (same grid for everyone):
+  ginop: picked 2.0  seeds0-9=294  seeds10-19=275
+  maxinp: picked 2.0  seeds0-9=247  seeds10-19=302
+  colstim: picked 2.0  seeds0-9=483  seeds10-19=427
+  fgts: picked 0.1  seeds0-9=241  seeds10-19=308
+
+Fresh-seed configs: ['ginop:2.0', 'maxinp:2.0', 'colstim:2.0', 'fgts:0.1']
+ginop:2.0 fresh-seed mean regret: 314 (18.0 min elapsed)
+maxinp:2.0 fresh-seed mean regret: 253 (23.5 min elapsed)
+colstim:2.0 fresh-seed mean regret: 436 (28.0 min elapsed)
+fgts:0.1 fresh-seed mean regret: 275 (32.3 min elapsed)
+
+wrote extension_dec1\paired_table.md, extension_dec1\regret_curves.png, extension_dec1\curves.npz, extension_dec1\grid_results.json
+total minutes: 32.3

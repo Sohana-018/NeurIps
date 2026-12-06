@@ -1,0 +1,73 @@
+=== GINOP reproduction: full run ===
+started: 2026-12-01 17:56:10
+python 3.13.1 | numpy 2.5.5 | matplotlib 3.11.2
+setup: d=10, 30 arms (+-1/sqrt(d)), hidden vector length 2, T=2000, seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+constants grid (same for all four): [0.25, 0.5, 1.0, 2.0, 4.0] | extra FGTS: [0.05, 0.1]
+theory rows: MaxInP eta 190.0 | CoLSTIM c1 8.7 | FGTS alpha 0.0135
+Random-pairs control: 2380
+--- ginop (17:56:11) ---
+ginop:0.25 mean regret over 20 runs: 882
+ginop:0.5 mean regret over 20 runs: 835
+ginop:1.0 mean regret over 20 runs: 343
+ginop:2.0 mean regret over 20 runs: 284
+ginop:4.0 mean regret over 20 runs: 480
+--- maxinp (18:06:59) ---
+maxinp:0.25 mean regret over 20 runs: 720
+maxinp:0.5 mean regret over 20 runs: 557
+maxinp:1.0 mean regret over 20 runs: 269
+maxinp:2.0 mean regret over 20 runs: 275
+maxinp:4.0 mean regret over 20 runs: 431
+maxinp:190.0 mean regret over 20 runs: 2358
+--- colstim (18:20:09) ---
+colstim:0.25 mean regret over 20 runs: 533
+colstim:0.5 mean regret over 20 runs: 486
+colstim:1.0 mean regret over 20 runs: 454
+colstim:2.0 mean regret over 20 runs: 455
+colstim:4.0 mean regret over 20 runs: 482
+colstim:8.7 mean regret over 20 runs: 614
+--- fgts (18:29:06) ---
+fgts:0.25 mean regret over 20 runs: 302
+fgts:0.5 mean regret over 20 runs: 340
+fgts:1.0 mean regret over 20 runs: 550
+fgts:2.0 mean regret over 20 runs: 711
+fgts:4.0 mean regret over 20 runs: 1445
+fgts:0.0135 mean regret over 20 runs: 626
+--- fgts_low (18:38:48) ---
+fgts:0.05 mean regret over 20 runs: 292
+fgts:0.1 mean regret over 20 runs: 274
+--- report ---
+Total regret after 2000 rounds, mean over seeds 0-19 (lower is better)
+  colstim:0.25     all20=    533   seeds0-9=    607   seeds10-19=    460
+  colstim:0.5      all20=    486   seeds0-9=    510   seeds10-19=    461
+  colstim:1.0      all20=    454   seeds0-9=    484   seeds10-19=    424
+  colstim:2.0      all20=    455   seeds0-9=    483   seeds10-19=    427
+  colstim:4.0      all20=    482   seeds0-9=    500   seeds10-19=    463
+  colstim:8.7      all20=    614   seeds0-9=    654   seeds10-19=    575
+  fgts:0.0135      all20=    626   seeds0-9=    643   seeds10-19=    610
+  fgts:0.05        all20=    292   seeds0-9=    265   seeds10-19=    318
+  fgts:0.1         all20=    274   seeds0-9=    241   seeds10-19=    308
+  fgts:0.25        all20=    302   seeds0-9=    257   seeds10-19=    347
+  fgts:0.5         all20=    340   seeds0-9=    316   seeds10-19=    365
+  fgts:1.0         all20=    550   seeds0-9=    522   seeds10-19=    577
+  fgts:2.0         all20=    711   seeds0-9=    788   seeds10-19=    633
+  fgts:4.0         all20=   1445   seeds0-9=   1224   seeds10-19=   1666
+  ginop:0.25       all20=    882   seeds0-9=    619   seeds10-19=   1145
+  ginop:0.5        all20=    835   seeds0-9=    958   seeds10-19=    711
+  ginop:1.0        all20=    343   seeds0-9=    392   seeds10-19=    295
+  ginop:2.0        all20=    284   seeds0-9=    294   seeds10-19=    275
+  ginop:4.0        all20=    480   seeds0-9=    453   seeds10-19=    507
+  maxinp:0.25      all20=    720   seeds0-9=    849   seeds10-19=    592
+  maxinp:0.5       all20=    557   seeds0-9=    658   seeds10-19=    457
+  maxinp:1.0       all20=    269   seeds0-9=    299   seeds10-19=    238
+  maxinp:190.0     all20=   2358   seeds0-9=   2358   seeds10-19=   2357
+  maxinp:2.0       all20=    275   seeds0-9=    247   seeds10-19=    302
+  maxinp:4.0       all20=    431   seeds0-9=    496   seeds10-19=    366
+
+Fair pick: choose each algorithm's constant on seeds 0-9 only, then report seeds 10-19.
+  ginop: picked 2.0 -> held-out regret (seeds 10-19) = 275  (+/- 29, one standard error)
+  maxinp: picked 2.0 -> held-out regret (seeds 10-19) = 302  (+/- 105, one standard error)
+  colstim: picked 2.0 -> held-out regret (seeds 10-19) = 427  (+/- 17, one standard error)
+  fgts: picked 0.1 -> held-out regret (seeds 10-19) = 308  (+/- 37, one standard error)
+
+wrote results_table.md and logs/run_all_log.txt
+total time (minutes): 45.9
