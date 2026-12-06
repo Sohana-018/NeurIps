@@ -1,4 +1,16 @@
-# GINOP Reproduction Study
+# NeurIPS 2026 Reproducibility Challenge
+
+Three papers reproduced with AI agents.
+
+| Paper | Verdict | Code and logs |
+|---|---|---|
+| Preference-Based Bandits (GINOP) | Inconclusive | This repo |
+| Stochastic resonance test-time defense | Reproduces | https://huggingface.co/Sohana08/sr-repro-at-resnet18-cifar10 |
+| ROVER reward-free pretraining | Verified | https://huggingface.co/Sohana08/rover-repro |
+
+---
+
+## GINOP Reproduction Study
 
 Independent reproduction and follow-up evaluation of **GINOP** (**arXiv:2609.39351**) in the linear contextual dueling bandits setting (Appendix F: `d = 10`, `30` arms drawn uniformly from `{-1/sqrt(d), +1/sqrt(d)}^d`, hidden vector length `S = 2.0`, `T = 2000` rounds, Bradley-Terry logistic duel feedback), compared against re-implementations of **MaxInP**, **CoLSTIM**, and **FGTS.CDB**.
 
