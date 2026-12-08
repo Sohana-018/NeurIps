@@ -4,7 +4,7 @@ Three papers reproduced with AI agents.
 
 | Paper | Verdict | Code and logs |
 |---|---|---|
-| Preference-Based Bandits (GINOP) | Inconclusive | This repo |
+| Preference-Based Bandits (GINOP) | Inconclusive | This repo / https://huggingface.co/spaces/Sohana08/ginop-repro |
 | Stochastic resonance test-time defense | Reproduces | https://huggingface.co/Sohana08/sr-repro-at-resnet18-cifar10 |
 | ROVER reward-free pretraining | Verified | https://huggingface.co/Sohana08/rover-repro |
 
